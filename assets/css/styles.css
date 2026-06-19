@@ -98,11 +98,13 @@ img{max-width:100%; height:auto; display:block}
 
 /* Header / Nav */
 .header{
-  position:sticky;
-  top:44px;
-  z-index:40;
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  z-index:999;
   backdrop-filter: blur(16px);
-  background: linear-gradient(180deg, rgba(7,7,11,.72), rgba(7,7,11,.42));
+  background: linear-gradient(180deg, rgba(7,7,11,.92), rgba(7,7,11,.72));
   border-bottom: 1px solid rgba(255,255,255,.10);
 }
 .nav{
@@ -414,6 +416,7 @@ body.nav-open .page-wrap{
 .page-wrap{
   transition: opacity .18s var(--ease), transform .18s var(--ease), filter .18s var(--ease);
   transform-origin: 50% 0%;
+  padding-top:120px;
 }
 
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
